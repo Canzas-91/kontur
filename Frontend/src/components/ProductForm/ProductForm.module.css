@@ -1,0 +1,80 @@
+.sectionHeading,
+.formFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.editor {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+  padding: 24px;
+}
+.sectionHeading {
+  margin: 28px 0 16px;
+}
+.sectionHeading h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.editor {
+  margin-top: 24px;
+}
+.editor .sectionHeading {
+  margin: 0 0 20px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.fields label {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  color: #525252;
+  font-size: 12px;
+}
+.fields input,
+.fields textarea,
+.fields select {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  padding: 11px 12px;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-size: 13px;
+}
+.fields textarea {
+  resize: vertical;
+}
+.fields :is(input, textarea, select):focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 3px;
+}
+.fullWidth {
+  grid-column: 1 / -1;
+}
+.formFooter {
+  margin-top: 22px;
+}
+.formFooter span {
+  color: #737373;
+  font-size: 11px;
+}
+@media (max-width: 700px) {
+.formFooter {
+    align-items: stretch;
+    flex-direction: column;
+  }
+.fields {
+    grid-template-columns: 1fr;
+  }
+.editor {
+    padding: 18px;
+  }
+}

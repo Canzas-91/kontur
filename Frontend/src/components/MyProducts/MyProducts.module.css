@@ -1,0 +1,124 @@
+.sectionHeading,
+.productTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.identity p {
+  color: #737373;
+  font-size: 12px;
+  margin: 0;
+}
+.product,
+.empty {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+  padding: 24px;
+}
+.productAvatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  background: #f2f2f2;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 650;
+}
+.sectionHeading {
+  margin: 28px 0 16px;
+}
+.sectionHeading h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.sectionHeading > span {
+  color: #737373;
+  font-size: 11px;
+}
+.productUrl:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 3px;
+}
+.products {
+  display: grid;
+  gap: 14px;
+}
+.identity {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.identity h3 {
+  font-size: 14px;
+  margin: 0 0 4px;
+}
+.productDescription {
+  margin: 16px 0 0;
+  font-size: 13px;
+  color: #525252;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.productUrl {
+  color: #111;
+  font-size: 12px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  border-top: 1px solid #e5e5e5;
+  margin: 20px 0 0;
+  padding-top: 16px;
+}
+.metrics dt {
+  color: #737373;
+  font-size: 11px;
+}
+.metrics dd {
+  margin: 5px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+.empty {
+  text-align: center;
+  padding: 45px 24px;
+}
+.emptyMark {
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  width: 48px;
+  height: 48px;
+  border: 1px dashed #b5b5b5;
+  border-radius: 14px;
+  font-size: 26px;
+}
+.empty h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+.empty p {
+  color: #737373;
+  font-size: 12px;
+  margin: 0 0 20px;
+}
+@media (max-width: 700px) {
+.productTop {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+.productTop > button {
+    width: 100%;
+  }
+.product {
+    padding: 18px;
+  }
+}

@@ -4,4 +4,3 @@ export const sections = [
   { path: "/chats", label: "Чаты", icon: "chats" },
   { path: "/profile", label: "Профиль", icon: "profile" },
 ];
-

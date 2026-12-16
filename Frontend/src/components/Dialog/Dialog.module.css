@@ -1,0 +1,34 @@
+.dialog {
+  color: #111;
+  background: #fff;
+  border: 1px solid #dedede;
+  border-radius: 16px;
+  width: min(420px, 100% - 32px);
+  padding: 0;
+}
+
+.dialog::backdrop {
+  background: #00000059;
+}
+
+.dialogBody {
+  padding: 24px;
+}
+
+.dialogHead {
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.dialogHead h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.dialogBody p {
+  color: #737373;
+  font-size: 14px;
+}
