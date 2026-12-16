@@ -1,0 +1,122 @@
+.sidebar {
+  z-index: 20;
+  background: #fff;
+  border-right: 1px solid #e5e5e5;
+  flex-direction: column;
+  width: 230px;
+  padding: 27px 19px;
+  display: flex;
+  position: fixed;
+  inset: 0 auto 0 0;
+  overflow-y: auto;
+}
+
+.brandMark {
+  border: 2px solid;
+  border-radius: 9px;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  font-size: 15px;
+  font-weight: 800;
+  display: grid;
+}
+
+.brandName {
+  letter-spacing: 0.025em;
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.brandName small {
+  color: #737373;
+  letter-spacing: 0;
+  margin-top: 5px;
+  font-size: 11px;
+  font-weight: 400;
+  display: block;
+}
+
+.roleLabel {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #737373;
+  margin: 35px 9px 10px;
+  font-size: 10px;
+}
+
+.roleSwitch {
+  gap: 5px;
+  display: grid;
+}
+
+.navigation {
+  border-top: 1px solid #e5e5e5;
+  margin-top: 25px;
+  padding-top: 23px;
+}
+
+.navList {
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+
+.sidebarFoot {
+  color: #737373;
+  margin-top: auto;
+  padding: 35px 10px 0;
+  font-size: 11px;
+}
+
+.sidebarFoot b {
+  color: #444;
+  margin-bottom: 5px;
+  font-weight: 600;
+  display: block;
+}
+
+@media (width<=600px) {
+  .sidebar {
+    border-bottom: 1px solid #e5e5e5;
+    border-right: 0;
+    width: 100%;
+    padding: 20px 16px 16px;
+    position: static;
+    overflow: visible;
+  }
+  
+  .roleLabel {
+    margin: 22px 0 10px;
+  }
+  
+  .roleSwitch {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  
+  .navigation {
+    z-index: 30;
+    padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+    background: #fff;
+    border-top: 1px solid #e5e5e5;
+    margin: 0;
+    position: fixed;
+    inset: auto 0 0;
+  }
+  
+  .navList {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  
+  .sidebarFoot {
+    display: none;
+  }
+}
+
+.workspace {
+  min-width: 0;
+}

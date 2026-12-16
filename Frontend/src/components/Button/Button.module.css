@@ -1,0 +1,144 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 41px;
+  padding: 10px 15px;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 550;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.button:hover {
+  background: #f2f2f2;
+}
+.button:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 4px;
+}
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.default {
+  border-color: #dedede;
+}
+.plain {
+  border-color: transparent;
+}
+.role {
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-color: transparent;
+  border-radius: 10px;
+  background: transparent;
+  text-align: left;
+  font-size: 13px;
+}
+.role[aria-pressed="true"] {
+  background: #f2f2f2;
+  border-color: #d4d4d4;
+}
+.role > span {
+  display: flex;
+}
+.role > span[hidden] {
+  display: flex;
+  visibility: hidden;
+}
+.link,
+.navigation {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 45px;
+  gap: 12px;
+  padding: 12px 13px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: #525252;
+  font-size: 13px;
+  font-weight: 400;
+}
+.navigation.active {
+  background: #111;
+  color: #fff;
+  font-weight: 600;
+}
+.brand {
+  justify-content: flex-start;
+  gap: 9px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.brand:hover {
+  background: transparent;
+}
+.profile {
+  gap: 10px;
+  min-height: 0;
+  padding: 5px;
+  border: 0;
+  background: transparent;
+}
+.profile strong,
+.profile small {
+  display: block;
+}
+.profile strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+.profile small {
+  color: #737373;
+  font-size: 10px;
+  font-weight: 400;
+}
+.close {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  min-height: 36px;
+  padding: 0;
+  font-size: 24px;
+  font-weight: 400;
+}
+@media (max-width: 850px) {
+  .default,
+  .plain {
+    padding-inline: 10px;
+  }
+  .profile > span:last-child {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .role {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+  .navigation {
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 9px 4px;
+    font-size: 11px;
+  }
+  .default,
+  .plain {
+    padding-inline: 8px;
+    font-size: 11px;
+  }
+}
