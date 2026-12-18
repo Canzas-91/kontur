@@ -97,24 +97,24 @@
   display: none;
 }
 @media (max-width: 700px) {
-.heading {
+  .heading {
     align-items: stretch;
     flex-direction: column;
   }
-.account {
+  .account {
     flex-wrap: wrap;
   }
-.private {
+  .private {
     margin-left: 0;
   }
-.stats > div {
+  .stats > div {
     padding: 14px 10px;
   }
-.stats strong {
+  .stats strong {
     font-size: 21px;
     overflow-wrap: anywhere;
   }
-.account {
+  .account {
     padding: 18px;
   }
 }

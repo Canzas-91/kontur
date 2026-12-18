@@ -111,14 +111,14 @@
   margin: 0 0 20px;
 }
 @media (max-width: 700px) {
-.productTop {
+  .productTop {
     flex-wrap: wrap;
     gap: 12px;
   }
-.productTop > button {
+  .productTop > button {
     width: 100%;
   }
-.product {
+  .product {
     padding: 18px;
   }
 }

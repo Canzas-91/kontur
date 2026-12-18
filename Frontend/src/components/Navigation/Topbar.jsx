@@ -17,7 +17,9 @@ export default function Topbar({ role, onOpenCart, onOpenMap }) {
           <Icon name="help" />
           Карта разделов
         </Button>
-        <Button variant="primary" to="/login">Войти</Button>
+        <Button variant="primary" to="/login">
+          Войти
+        </Button>
         <Button variant="profile" to="/profile" aria-label="Открыть профиль">
           <span className={styles.userCircle}>
             <Icon name="profile" />

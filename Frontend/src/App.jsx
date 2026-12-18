@@ -1,12 +1,12 @@
-import Kontur from './components/Kontur'
-import './App.css'
+import Kontur from "./components/Kontur";
+import "./App.css";
 
 function App() {
   return (
     <div className="App">
-        <Kontur />
+      <Kontur />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

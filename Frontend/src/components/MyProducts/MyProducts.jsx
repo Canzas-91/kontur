@@ -1,7 +1,12 @@
 import Button from "../Button/Button";
 import styles from "./MyProducts.module.css";
 
-export default function MyProducts({ role, products, onAddProduct, onEditProduct }) {
+export default function MyProducts({
+  role,
+  products,
+  onAddProduct,
+  onEditProduct,
+}) {
   return (
     <section aria-label="Мои продукты">
       <div className={styles.sectionHeading}>
