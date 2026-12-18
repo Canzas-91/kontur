@@ -1,0 +1,6 @@
+.cart ul { margin: 0; padding: 0; list-style: none; }
+.cart li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 0; border-bottom: 1px solid #eee; }
+.cart strong { font-size: 13px; }
+.cart li span { display: block; font-size: 11px; color: #737373; margin-top: 4px; }
+.total { display: flex; justify-content: space-between; margin: 22px 0; }
+.note { font-size: 11px; color: #737373; }

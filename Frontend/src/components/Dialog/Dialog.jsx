@@ -4,7 +4,7 @@ import Icon from "../Icon/Icon";
 import { sections } from "../Navigation/sections";
 import styles from "./Dialog.module.css";
 
-export default function Dialog({ panel, onClose }) {
+export default function Dialog({ panel, title, children, onClose }) {
   const dialogRef = useRef(null);
   const titleId = useId();
 
@@ -30,7 +30,7 @@ export default function Dialog({ panel, onClose }) {
       <div className={styles.dialogBody}>
         <div className={styles.dialogHead}>
           <h2 id={titleId}>
-            {panel === "cart" ? "Корзина" : "Карта разделов"}
+            {title || (panel === "cart" ? "Корзина" : "Карта разделов")}
           </h2>
           <Button
             variant="close"
@@ -40,7 +40,7 @@ export default function Dialog({ panel, onClose }) {
             ×
           </Button>
         </div>
-        {panel === "cart" ? (
+        {children ?? (panel === "cart" ? (
           <>
             <p>В корзине пока нет размещений.</p>
             <Button
@@ -65,7 +65,7 @@ export default function Dialog({ panel, onClose }) {
               </Button>
             ))}
           </nav>
-        )}
+        ))}
       </div>
     </dialog>
   );
